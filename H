@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Website</title>
+</head>
+<body>
+
+    <h1>Hello from my phone</h1>
+    <p>This website was made and published using only a phone.</p>
+
+</body>
+</html>
